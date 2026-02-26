@@ -1,2 +1,4 @@
 # Tutor-Link-Project
 Application that assists SFSU students with finding tutors locally
+
+SFSU TutorLink is a campus-only marketplace created to connect San Francisco State University students with peer tutors for specific academic courses. It replaces disorganized Discord servers and group chats with a centralized hub where users search for help by official SFSU course numbers and departments. While browsing is open to the public, secure features like messaging and creating tutor listings are restricted to community members with a verified @sfsu.edu email address. To maintain academic standards, every tutor post undergoes manual admin review before being marked live for student search results. Technically, the site implements a Model-View-Controller architecture using a Node.js and Express backend, a React/Next.js frontend, and a relational database managed through Knex, all deployed on an AWS EC2 instance
